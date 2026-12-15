@@ -21,7 +21,7 @@ const products = {
         description: "Bergamot, Mandarin Orange and Ginger"
     },
 
-    cocoé: {
+    cocoe: {
         name: "COCOÉ",
         price: 15.00,
         description: "Orange, Jasmine and Patchouli"
