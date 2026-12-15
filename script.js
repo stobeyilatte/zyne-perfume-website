@@ -21,8 +21,8 @@ const products = {
         description: "Bergamot, Mandarin Orange and Ginger"
     },
 
-    cocoe: {
-        name: "COCOE",
+    cocoé: {
+        name: "COCOÉ",
         price: 15.00,
         description: "Orange, Jasmine and Patchouli"
     },
@@ -539,7 +539,7 @@ function showQuizResult() {
         quizAnswers.fragrance === "floral" ||
         quizAnswers.mood === "elegant"
     ) {
-        result = "cocoe";
+        result = "cocoé";
 
     } else if (
         quizAnswers.fragrance === "sweet" ||
