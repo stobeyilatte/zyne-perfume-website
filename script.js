@@ -42,7 +42,7 @@ const products = {
 // Add the official Malaysian WhatsApp number later.
 // Format: 60123456789 (without + or spaces).
 
-const WHATSAPP_NUMBER = "";
+const WHATSAPP_NUMBER = "60139340092";
 
 
 /* =====================================
